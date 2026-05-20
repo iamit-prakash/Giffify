@@ -1,2 +1,2 @@
 #Demo link:
-https://giffify-beta.vercel.app/
+https://iamit-prakash.github.io/Giffify/
